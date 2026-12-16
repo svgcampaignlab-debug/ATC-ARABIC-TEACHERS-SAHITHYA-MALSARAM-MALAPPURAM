@@ -1,0 +1,33 @@
+{
+ "id": "./?app=atc-malappuram",
+ "name": "ATC അറബി അധ്യാപക സാഹിത്യ മത്സരം — മലപ്പുറം",
+ "short_name": "ATC മലപ്പുറം",
+ "description": "Arabic Teachers' Academic Complex · മലപ്പുറം ജില്ല · അറബി അധ്യാപക സാഹിത്യ മത്സരം",
+ "lang": "ml",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#fdf6e6",
+ "theme_color": "#1d1550",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
